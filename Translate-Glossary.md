@@ -11,7 +11,7 @@
 | data | 데이터 |
 | Application | 애플리케이션 |
 | External Plugins | 외부 플러그인 |
-| Third Plugins | 써드파티 플러그인 |
+| Third Plugins | 서드파티 플러그인 |
 | syntax | 문법 |
 | Embedding Expressions | 표현식 포함하기 |
 | Attributes | 어트리뷰트 |
