@@ -34,7 +34,7 @@
 
 | 용어 | 번역 |
 | :---: | :---: |
-| Tip | 팁 |
+| tip | 팁 |
 | example | 예시 |
 | chapter | 장 |
 | spec, specifiation | 명세 |
