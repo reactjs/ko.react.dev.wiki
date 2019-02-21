@@ -1,4 +1,5 @@
 # React
+https://github.com/reactjs/ko.reactjs.org/issues/2
 
 | 용어 | 번역 |
 | :---: | :---:|
