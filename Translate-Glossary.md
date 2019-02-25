@@ -62,5 +62,3 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | bundle | 번들 |
 | package | 패키지 |
 | Create React App | 크리에이트 리액트 앱
-
-참고: @gnujoow @taehwanno @hg-pyun @taggon 
