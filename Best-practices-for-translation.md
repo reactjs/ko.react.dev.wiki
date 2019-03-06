@@ -1,4 +1,5 @@
 # 모범사례
+https://github.com/reactjs/ko.reactjs.org/issues/27 
 
 ## 쌍점은 거의 사용하지 않습니다.
 
