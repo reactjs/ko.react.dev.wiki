@@ -29,7 +29,14 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | mock | 모의 |
 | callback | 콜백 | 
 | synthetic event| 합성 이벤트 |
-
+| higher order component | 고차 컴포넌트 |
+| mount | 마운트 |
+| unmount | 마운트 해제 |
+| form | 폼 |
+| wrapper | 래퍼 |
+| children | 자식 |
+| Code-Splitting | 코드 분할 |
+| reconciliation | 재조정 |
 
 # 일반
 
@@ -40,6 +47,7 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | chapter | 장 |
 | spec, specifiation | 명세 |
 | camelCase | 캐멀 케이스 |
+| note | 주의 |
 
 
 # 번역하면 안되는 용어
@@ -62,3 +70,4 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | bundle | 번들 |
 | package | 패키지 |
 | Create React App | 크리에이트 리액트 앱
+|  key | 키 |
