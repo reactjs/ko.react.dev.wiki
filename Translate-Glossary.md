@@ -29,7 +29,7 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | mock | 모의 |
 | callback | 콜백 | 
 | synthetic event| 합성 이벤트 |
-| forwarding ref |  |
+
 
 # 일반
 
