@@ -37,6 +37,7 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | children | 자식 |
 | Code-Splitting | 코드 분할 |
 | reconciliation | 재조정 |
+| property | 프로퍼티 |
 
 # 일반
 
