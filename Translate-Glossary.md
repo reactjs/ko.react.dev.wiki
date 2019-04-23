@@ -73,3 +73,4 @@ https://github.com/reactjs/ko.reactjs.org/issues/2
 | Create React App | 크리에이트 리액트 앱
 |  key | 키 |
 | Hook | 훅 |
+| effect(hook 관련한 설명에서 사용 될 때) | 이펙트 |
