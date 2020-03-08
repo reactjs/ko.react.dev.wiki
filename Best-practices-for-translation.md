@@ -64,7 +64,7 @@ React는 DOM 엘리먼트를 렌더합니다.
 아주 가끔 꼭 필요할 때가 있기는 하지만 영어 표현에 많은 `당신`이나 `여러분`, `우리`같은 표현은 안 쓰는 게 훨씬 자연스럽습니다.
 
 ```
-🇬🇧 Let's say you want to output "Hello, world" in an DOM element.
+🇬🇧 Let's say you want to output "Hello, world" in a DOM element.
 
 👍모범 사례
 DOM 엘리먼트에 "Hello, World"를 표현한다고 생각해봅시다.
