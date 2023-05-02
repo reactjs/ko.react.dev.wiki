@@ -37,6 +37,13 @@
 | Code-Splitting | 코드 분할 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
 | reconciliation | 재조정 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
 | property | 프로퍼티 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| API reference | API 레퍼런스 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
+| user interfaces | 사용자 인터페이스 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
+| markup | 마크업 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
+| interactivity | 상호작용 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
+| architecture | 아키텍처 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
+| full-stack | 풀스택 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
+
 
 # 일반
 
