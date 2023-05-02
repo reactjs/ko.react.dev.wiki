@@ -1,43 +1,42 @@
 # React
-https://github.com/reactjs/ko.reactjs.org/issues/2
 
-| 용어 | 번역 |
-| :---: | :---:|
-| Tutorial | 자습서 |
-| Declarative | 선언적인 |
-| Component | 컴포넌트 |
-| Stateful Component | 유상태 컴포넌트 |
-| Stateless Component | 무상태 컴포넌트 |
-| render | 렌더링하다 |  
-| data | 데이터 |
-| Application | 애플리케이션 |
-| External Plugins | 외부 플러그인 |
-| Third Plugins | 서드파티 플러그인 |
-| syntax | 문법 |
-| Embedding Expressions | 표현식 포함하기 |
-| Attributes | 어트리뷰트 |
-| Elements | 엘리먼트 |
-| Function / Functional Components | 함수 컴포넌트 |
-| Class Components | 클래스 컴포넌트 |
-| Composition | 합성 |
-| Inheritance | 상속 |
-| Lifecycle | 생명주기 |
-| Handling Events | 이벤트 처리 |
-| Conditional Rendering | 조건부 렌더링 |
-| Operator | 연산자 |
-| reuse | 재사용 |
-| mock | 모의 |
-| callback | 콜백 | 
-| synthetic event| 합성 이벤트 |
-| higher order component | 고차 컴포넌트 |
-| mount | 마운트 |
-| unmount | 마운트 해제 |
-| form | 폼 |
-| wrapper | 래퍼 |
-| children | 자식 |
-| Code-Splitting | 코드 분할 |
-| reconciliation | 재조정 |
-| property | 프로퍼티 |
+| 용어 | 번역 | 논의 |
+| :---: | :---:| :---: |
+| Tutorial | 자습서 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Declarative | 선언적인 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Component | 컴포넌트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Stateful Component | 유상태 컴포넌트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Stateless Component | 무상태 컴포넌트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| render | 렌더링하다 |   [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| data | 데이터 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Application | 애플리케이션 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| External Plugins | 외부 플러그인 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Third Plugins | 서드파티 플러그인 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| syntax | 문법 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Embedding Expressions | 표현식 포함하기 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Attributes | 어트리뷰트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Elements | 엘리먼트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Function / Functional Components | 함수 컴포넌트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Class Components | 클래스 컴포넌트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Composition | 합성 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Inheritance | 상속 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Lifecycle | 생명주기 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Handling Events | 이벤트 처리 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Conditional Rendering | 조건부 렌더링 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Operator | 연산자 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| reuse | 재사용 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| mock | 모의 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| callback | 콜백 |  [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| synthetic event| 합성 이벤트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| higher order component | 고차 컴포넌트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| mount | 마운트 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| unmount | 마운트 해제 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| form | 폼 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| wrapper | 래퍼 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| children | 자식 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| Code-Splitting | 코드 분할 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| reconciliation | 재조정 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
+| property | 프로퍼티 | [#2](https://github.com/reactjs/ko.reactjs.org/issues/2) |
 
 # 일반
 
