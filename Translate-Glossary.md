@@ -43,7 +43,7 @@
 | interactivity | 상호작용 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
 | architecture | 아키텍처 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
 | full-stack | 풀스택 | [#569](https://github.com/reactjs/ko.react.dev/issues/569) |
-| browser extension | 브라우저 확장 프로그램 | #610 |
+| browser extension | 브라우저 확장 프로그램 | [#610](https://github.com/reactjs/ko.react.dev/issues/610) |
 
 
 # 일반
