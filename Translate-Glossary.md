@@ -49,14 +49,16 @@
 
 # 일반
 
-| 용어 | 번역 |
-| :---: | :---: |
-| tip | 팁 |
-| example | 예시 |
-| chapter | 장 |
-| spec, specifiation | 명세 |
-| camelCase | 캐멀 케이스 |
-| note | 주의 |
+| 용어 | 번역 | 논의 |
+| :---: | :---: | :---: | 
+| tip | 팁 |  |
+| example | 예시 |  |
+| chapter | 장 |  |
+| spec, specifiation | 명세 |  |
+| camelCase | 캐멀 케이스 |  |
+| note | 주의 |  |
+| parameter | 매개변수 | [#614](https://github.com/reactjs/ko.react.dev/issues/614) |
+| argument | 인수 | [#614](https://github.com/reactjs/ko.react.dev/issues/614) |
 
 
 # 번역하면 안되는 용어
