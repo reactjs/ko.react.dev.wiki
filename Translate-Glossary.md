@@ -85,4 +85,4 @@
 |  key | 키 |
 | Hook | 훅 |
 | effect(hook 관련한 설명에서 사용 될 때) | 이펙트 |
-| props drilling | 프롭 드릴링 |
+| props drilling | 프롭스 드릴링 |
