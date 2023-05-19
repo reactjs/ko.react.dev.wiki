@@ -88,3 +88,4 @@
 | effect(hook 관련한 설명에서 사용 될 때) | 이펙트 |
 | props drilling | 프롭스 드릴링 |
 | batch(ing) | 배치 |
+| Loading indicators | 로딩 인디케이터 |
