@@ -70,6 +70,7 @@
 | React | 리액트 |
 | props | 프로퍼티즈. 단수형이라면 프로퍼티 |
 | state | 스테이트 |
+| dispatch | 디스패치 |
 | context | 컨텍스트 |
 | DOM | 돔 |
 | ref | 레퍼런스 |
