@@ -92,3 +92,4 @@
 | props drilling | 프롭스 드릴링 |
 | batch(ing) | 배치 |
 | Loading indicators | 로딩 인디케이터 |
+| memo, memoization, memoized | 메모 |
