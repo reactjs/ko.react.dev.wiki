@@ -93,3 +93,4 @@
 | batch(ing) | 배치 |
 | Loading indicators | 로딩 인디케이터 |
 | memo, memoization, memoized | 메모 |
+| suspense | 서스펜스 |
