@@ -59,9 +59,10 @@
 | note | 주의 |  |
 | parameter | 매개변수 | [#614](https://github.com/reactjs/ko.react.dev/issues/614) |
 | deprecated | 더 이상 사용되지 않습니다. | [#632](https://github.com/reactjs/ko.react.dev/issues/632) |
-| pitfall | 주의하세요! | [#632](https://github.com/reactjs/ko.react.dev/issues/632)) |
+| pitfall | 주의하세요! | [#632](https://github.com/reactjs/ko.react.dev/issues/632) |
 | note | 중요합니다! | [#632](https://github.com/reactjs/ko.react.dev/issues/632) |
 | wip | 개발중이에요 | [#632](https://github.com/reactjs/ko.react.dev/issues/632) |
+| Returns | 반환값 | 제목으로 사용된 경우 [#725](https://github.com/reactjs/ko.react.dev/issues/725) |
 
 
 # 번역하면 안되는 용어
