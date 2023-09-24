@@ -96,3 +96,4 @@
 | Loading indicators | 로딩 인디케이터 |
 | memo, memoization, memoized | 메모 |
 | suspense | 서스펜스 |
+| clean up, cleanup function | 클린업, 클린업 함수 |
