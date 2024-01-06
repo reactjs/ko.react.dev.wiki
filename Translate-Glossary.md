@@ -100,3 +100,4 @@
 | memo, memoization, memoized | 메모 | |
 | suspense | 서스펜스 | |
 | clean up, cleanup function | 클린업, 클린업 함수 | |
+| Error Boundary | 에러 바운더리 | [#769](https://github.com/reactjs/ko.react.dev/issues/769) |
