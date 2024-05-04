@@ -65,7 +65,7 @@
 | wip | 개발중이에요 | [#632](https://github.com/reactjs/ko.react.dev/issues/632) |
 | Returns | 반환값 | 제목으로 사용된 경우 [#725](https://github.com/reactjs/ko.react.dev/issues/725) |
 | logic | 로직 | [#695](https://github.com/reactjs/ko.react.dev/issues/695) |
-
+| dependency | 의존성 | [#841](https://github.com/reactjs/ko.react.dev/issues/841) |
 
 # 번역하면 안되는 용어
 
